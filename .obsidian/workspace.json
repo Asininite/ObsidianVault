@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Obsidian Vault/! Courses/9. Application Security/Module 1/3. OSI Model.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3. OSI Model"
+              "title": "README"
             }
           }
         ]
@@ -178,6 +178,10 @@
   },
   "active": "00ab3177034a1327",
   "lastOpenFiles": [
+    "Pasted image 20260730164033.png",
+    "Obsidian Vault/! Courses/9. Application Security/Module 1/6. TLS SSL.md",
+    "Obsidian Vault/! Courses/2. IBM Github/Cheatsheet.md",
+    "Obsidian Vault/! Courses/9. Application Security/Module 1/3. OSI Model.md",
     "Obsidian Vault/College/AAD/Module 1/! 5. Recursion Tree Method.md",
     "Obsidian Vault/College/AAD/Module 1/! 4. Recursive Function.md",
     "Obsidian Vault/College/AAD/Module 1/! 2. Analysis of Algorithm.md",
@@ -219,10 +223,6 @@
     "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/9. Tracing Container Applications.md",
     "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/8. Telemetry and Tracing Tools.md",
     "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/7.  Intro to Telemetry.md",
-    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/6. IBM Instana.md",
-    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/5. Sampling.md",
-    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/4. Cloud Native Observability Tools.md",
-    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/3. Cloud Native Observability.md",
-    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/2. 3 Pillars of Observability.md"
+    "Obsidian Vault/! Courses/10. Monitoring Observability DevOps/Module 4/6. IBM Instana.md"
   ]
 }
